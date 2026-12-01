@@ -1,6 +1,6 @@
 module github.com/kubeflow/model-registry/ui/bff
 
-go 1.24.3
+go 1.25.0
 
 require (
 	github.com/brianvoe/gofakeit/v7 v7.1.2
@@ -49,7 +49,7 @@ require (
 	go.uber.org/zap v1.27.0 // indirect
 	golang.org/x/net v0.39.0 // indirect
 	golang.org/x/oauth2 v0.29.0 // indirect
-	golang.org/x/sys v0.32.0 // indirect
+	golang.org/x/sys v0.44.0 // indirect
 	golang.org/x/term v0.31.0 // indirect
 	golang.org/x/text v0.24.0 // indirect
 	golang.org/x/time v0.11.0 // indirect
