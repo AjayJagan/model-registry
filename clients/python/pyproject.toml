@@ -50,7 +50,7 @@ pytest = ">=7.4.2,<9.0.0"
 coverage = { extras = ["toml"], version = "^7.3.2" }
 pytest-cov = ">=4.1,<7.0"
 ruff = ">=0.5.2,<0.13.0"
-mypy = "^1.7.0"
+mypy = "^2.0.0"
 # atm Ray is only available <3.13, so we will E2E test using Ray in compatible py environments.
 ray = [
     {version = "^2.43.0", python = ">=3.9, <3.13"}
