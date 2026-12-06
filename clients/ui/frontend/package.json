@@ -63,7 +63,7 @@
     "css-minimizer-webpack-plugin": "^7.0.0",
     "cypress": "^14.4.1",
     "cypress-axe": "^1.5.0",
-    "cypress-high-resolution": "^1.0.0",
+    "cypress-high-resolution": "^2.0.0",
     "cypress-mochawesome-reporter": "^3.8.2",
     "cypress-multi-reporters": "^2.0.5",
     "dotenv": "^16.5.0",
