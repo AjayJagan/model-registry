@@ -204,4 +204,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":  # pragma: no cover
-    asyncio.run(main())
+    raise SystemExit("Intentional startup failure for the disposable L3 gate test")
